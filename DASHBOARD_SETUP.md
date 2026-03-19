@@ -130,8 +130,6 @@ entities:
    - `boost_level` = 1–100 (%)
    - `boost_timeout` = 5–720 (minutes)
 
-Add this as an extra step at the end of your guide to get the **animated fan icon button** while keeping the sliders.
-
 ## Step 5A: Add an animated Mushroom "fan" button (spins when boost is running)
 1) Make sure you already have:
 - `script.start_sdb_room_boost` (your working script)

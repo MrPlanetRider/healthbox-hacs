@@ -30,7 +30,7 @@ Local integration for Renson Healthbox 3 with sensors, boost controls, and dashb
 
 ## Dashboard Setup
 
-For a complete dashboard setup with sliders, scripts, and animated fan examples, see [DASHBOARD_SETUP.md](DASHBOARD_SETUP.md).
+For a complete dashboard setup with sliders, scripts, and animated fan examples, see [DASHBOARD_SETUP](DASHBOARD_SETUP.md).
 
 ## Installation
 
